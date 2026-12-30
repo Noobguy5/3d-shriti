@@ -1,0 +1,25 @@
+*{box-sizing:border-box}body{margin:0;overflow:hidden;background:#eaddec;color:#41344e;font:15px system-ui}canvas{display:block;touch-action:none}header{position:fixed;z-index:2;inset:max(14px,env(safe-area-inset-top)) 3vw auto;display:flex;justify-content:space-between;pointer-events:none;gap:5px}button,#brand{border:1px solid #ffffffba;background:#fffaf3f2;border-radius:24px;box-shadow:0 3px 10px #49374b22;padding:11px 16px;color:inherit;font:600 14px system-ui;cursor:pointer;min-height:44px;pointer-events:auto}button:hover{background:#eee5ff}button:active{scale:.96}#brand{border-radius:16px;cursor:default}#title{font: bold 19px Georgia}small{display:block;color:#705883;margin-top:3px}#tools,.row{display:flex;gap:6px;align-items:center;justify-content:center;flex-wrap:wrap}#tools{align-content:start}#tools button{padding:8px;min-width:44px;font-size:19px}#tools #edit{font-size:13px}
+dialog{color:inherit;background:#fff9ef;width:min(460px,94vw);max-height:88dvh;border:5px solid #fff;border-radius:26px;box-shadow:0 24px 60px #33274340;padding:32px 22px;text-align:center;overflow:auto;overflow-wrap:anywhere}dialog::backdrop{background:#392b4742}#close{position:absolute;top:5px;right:6px;padding:0;width:42px;min-height:42px;font-size:23px;z-index:2}
+h2{font: bold 27px/1.17 Georgia;color:#654d78;margin:12px auto 16px;text-wrap:balance}h2:before{content:'✿';display:block;color:#cf809e;margin-bottom:10px}p{white-space:pre-line;line-height:1.65}article>button{margin:4px}.primary,#action{background:#644b7d;color:white}.letter{text-align:left;font:18px/1.8 Georgia;background:repeating-linear-gradient(transparent 0 31px,#a7869930 32px);padding:14px}
+#action{position:fixed;bottom:max(7vh,24px);left:50%;transform:translateX(-50%);max-width:75vw}
+#loading{position:fixed;inset:0;display:grid;place-content:center;font-size:36px;background:#e6dcee;z-index:6}
+video,img{max-height:52dvh;width:100%;object-fit:contain;border-radius:12px}dialog.wide{width:min(90vw,760px)}label{display:block;text-align:left;margin:12px 0;font-weight:600}input,select,textarea{font:16px system-ui;display:block;width:100%;min-width:0;padding:9px;border:1px solid #ded2e4;border-radius:9px;accent-color:#755791}input[type=checkbox]{width:22px;height:22px}textarea{min-height:95px}#stick,#run{display:none}
+@media(pointer:coarse),(max-width:780px){
+#stick,#run{display:grid;position:fixed;bottom:max(6vh,env(safe-area-inset-bottom));touch-action:none;user-select:none}#stick{left:6vw;background:#fff6;border:2px solid white;border-radius:50%;width:106px;height:106px;place-items:center}#stick i{width:46px;height:46px;background:#816497bb;border:2px solid white;border-radius:50%}#run{right:7vw;place-content:center}#action{bottom:calc(7vh + 113px);width:max-content}#brand{padding:9px;max-width:49vw}#title{font-size:15px}#tools{justify-content:end;max-width:52vw}#tools button{min-width:37px;min-height:38px;padding:5px}#tools #edit{font-size:11px}}
+
+.map{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.map div{background:#e7dbec;padding:18px 3px;border-radius:8px;font-size:13px}.map .here{background:#70577e;color:white}#editing{position:fixed;top:100px;left:12px;z-index:4;color:#684978;background:white;padding:8px;border-radius:10px}#editing button{margin:3px}
+
+canvas{position:fixed;inset:0;z-index:-1}body{isolation:isolate}#stick,#run,#action{z-index:1}
+
+.showing :is(header,#stick,#run,#action,#editing){display:none!important}
+#cinema{position:fixed;z-index:9;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(94vw,670px);border-radius:19px;padding:10px 12px;color:#fff7e7;background:#30253cec;text-align:center;box-shadow:0 6px 23px #20162845;touch-action:none}
+#cinema div{display:flex;align-items:center;gap:5px;margin-top:5px}
+#cinema button{padding:4px;background:#574765;color:white;border:0;width:40px;min-height:39px;font-size:18px}
+#cinema input{padding:0;accent-color:#ecc2dd}
+#cinema small{color:white;white-space:nowrap;font-size:11px}
+#timeline{flex:1}
+#cinema #volume{width:72px}
+#largeFilm{position:fixed;inset:0;background:#221a2ce8;z-index:8;padding:4vh 3vw 128px}
+#largeFilm video{max-height:none;height:100%;object-fit:contain}
+@media(max-width:560px){#cinema div{flex-wrap:wrap;justify-content:center}#timeline{order:-2;flex:1 1 68%}#clock{order:-1}#cinema button{width:34px}#cinema #volume{width:12vw}#largeFilm{padding-bottom:155px}}
+

@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Museum</title><link rel="icon" href="data:,"><link rel="stylesheet" href="css/style.css"></head>
+<body><div id="loading">✿</div>
+<header><div id="brand"><b id="title"></b><small id="location"></small></div><div id="tools"></div></header>
+<div id="stick"><i></i></div><button id="run"></button><button id="action" hidden></button>
+<dialog><button id="close">×</button><article></article></dialog>
+<audio id="audio" preload="none"></audio>
+<script type="application/json" id="museum-data">
+{
+  "title": "Shriti’s Little Museum",
+  "guest": "Shriti",
+  "creator": "Piyu",
+  "welcome": "Welcome to your little museum, Shriti",
+  "credit": "Made especially for you, byPiyu",
+  "rooms": [
+    "Entrance Hall",
+    "Photo Gallery",
+    "Flower Room",
+    "Little Cinema",
+    "Letter Room",
+    "Secret Exhibit"
+  ],
+  "directory": "Museum directory",
+  "secret": "A little secret",
+  "ending": "Out of all the things in this museum, the friendship behind it is the most special.",
+  "signature": "— {creator}",
+  "photos": [
+    {
+      "title": "A little moment",
+      "caption": "",
+      "src": "assets/photos/ee255d8f-128f-4a0e-9d0c-2ace11d0dcde.jpg"
+    },
+    {
+      "title": "A favourite",
+      "caption": "",
+      "src": "assets/photos/50343eaa-3aa4-4b51-8294-9f94dd123ba8.jpg"
+    },
+    {
+      "title": "A day to remember",
+      "caption": "",
+      "src": "assets/photos/f6eb8b72-690d-4c9a-bf3d-e211c20467b2.jpg"
+    },
+    {
+      "title": "Little things",
+      "caption": "",
+      "src": "assets/photos/4ffcafc0-f270-4443-b6b8-bd6ae3fecfe4.jpg"
+    },
+    {
+      "title": "New exhibit",
+      "src": "assets/photos/9fd080d6-a08e-4fce-af13-ddac92101aff.jpg",
+      "caption": ""
+    }
+  ],
+  "flowers": [
+    {
+      "title": "Daisy",
+      "text": "Your kindness makes people feel welcome."
+    },
+    {
+      "title": "Cosmos",
+      "text": "I like how you find joy in the little things."
+    },
+    {
+      "title": "Sunflower",
+      "text": "You make it easy to be myself."
+    },
+    {
+      "title": "Forget-me-not",
+      "text": "I’m really glad we’re friends."
+    }
+  ],
+  "letters": [
+    {
+      "title": "For you",
+      "text": "DearShriti\n\nI made this place so you’d have something small to explore whenever you feel like it. I hope it makes you smile. You are a very good friend of mine ",
+      "signature": "Your friend, piyu"
+    },
+    {
+      "title": "A reminder",
+      "text": "Dear Shriti\n\nYou don’t have to have everything figured out. Take your time. I’m rooting for you.",
+      "signature": "Your friend, {creator}"
+    },
+    {
+      "title": "Thank you",
+      "text": "Dear Shriti\n\nThanks for being you. It means a lot to call you my friend. Thnaks for the kinderjoy",
+      "signature": "Your friend, piyu"
+    }
+  ],
+  "films": [
+    {
+      "title": "Idk I like this film",
+      "src": "assets/videos/84ad12cd-1a5e-431c-a278-083d8c5b3f2b.mp4"
+    }
+  ],
+  "songs": [
+    {
+      "title": "Because I became you",
+      "src": "assets/music/395b9339-b2d3-4d1b-a602-33b31501d752.mp3"
+    },
+    {
+      "title": "Tu meri heer maine dil sei mana tujhe",
+      "src": "assets/music/07d3aa86-c307-45f7-91d1-a5c6aa4889b0.mp3"
+    }
+  ],
+  "labels": {
+    "enlarge": "Enlarged view",
+    "fullscreen": "Fullscreen",
+    "mute": "Mute",
+    "seek": "Seek",
+    "start": "Explore",
+    "move": "WASD / arrows · Shift to run · Drag to look · E to interact",
+    "touch": "Move with the left stick. Swipe on the right to look around. Tap a prompt to explore.",
+    "settings": "Settings",
+    "music": "Music",
+    "reset": "Return to entrance",
+    "run": "Run",
+    "sit": "Sit & watch",
+    "stand": "Stand up",
+    "wave": "Wave",
+    "close": "Close",
+    "missing": "Coming soon",
+    "next": "Next",
+    "prev": "Previous",
+    "quality": "Graphics",
+    "volume": "Music volume",
+    "sfx": "Sound effects",
+    "sensitivity": "Camera sensitivity",
+    "reduce": "Reduced motion",
+    "map": "Map",
+    "watch": "Watch film",
+    "play": "Play / pause",
+    "shuffle": "Shuffle",
+    "repeat": "Repeat"
+  }
+}
+</script>
+<script type="module" src="js/game.js"></script></body></html>
